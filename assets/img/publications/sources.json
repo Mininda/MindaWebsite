@@ -3,6 +3,17 @@
   "note": "Original figures from the adjacent, fully attributed publications. No diagrams were redrawn. The first method or pipeline figure was selected in each paper.",
   "figures": [
     {
+      "file": "secretagent-figure-1.png",
+      "retrieved": "2026-11-27",
+      "figure_link": "https://arxiv.org/html/2611.26936v1#S0.F1",
+      "paper": "SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision Language Models",
+      "source": "https://arxiv.org/abs/2611.26936",
+      "original_image": "https://arxiv.org/html/2611.26936v1/secretagent_pipeline.png",
+      "figure": 1,
+      "extraction": "Unmodified 2000 by 1256 PNG downloaded from the paper's arXiv HTML.",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
       "file": "bad-dice-figure-1.png",
       "figure_link": "https://aclanthology.org/2026.acl-long.1051.pdf#page=2",
       "paper": "Large Language Models Are Bad Dice Players",
